@@ -1,0 +1,54 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    color: white;
+    text-align: center;
+    margin: 40px;
+    background-color: purple;
+    height: 45px;
+}
+
+h2{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.capa_izquierda{
+    margin: auto;
+    width: 400px;
+    border-style: solid;
+    border-width: 10px;
+    border-color: gainsboro;
+}
+
+.table, tr, th{
+    border:  1px rgb(69, 129, 0) solid; 
+    border-collapse: collapse;
+    margin: auto;
+    color: plum;
+    text-align: center;
+}
+
+.Primera_linea{
+    background-color: blue;
+}
+
+.Primera_fila{
+    background-color: rgb(235, 255, 120);
+}
+
+footer{
+     font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    color: white;
+    text-align: center;
+    margin: 30px;
+    background: linear-gradient(to right, purple, orange);
+    height: 45px;
+}

@@ -1,0 +1,21 @@
+body {
+    font-family: Verdana, Geneva, sans-serif; /* Fuente Verdana, con alternativas */
+  font-size: 12px; /* Tamaño de la letra */
+  font-weight: normal; /* Estilo normal, no negrita */
+  color: #333366; /* Un color azul oscuro */
+  background-image: url('imagenes/fondo.gif'); /* Ruta a tu imagen de fondo */
+  background-repeat: no-repeat; /* Opcional: para que la imagen no se repita */
+  background-size: cover; /* Opcional: para que la imagen cubra todo el fondo */
+}
+
+h1{
+     font-family: "Georgia", serif; /* Especifica Georgia como primera opción, con un fallback serif */
+  font-size: 36px;             /* Establece el tamaño del texto a 36 píxeles */
+  font-weight: 700;           /* Pone el texto en negrita (700 es el valor para bold) */
+  color: #800000;  
+}
+
+h2¨{
+  font-size: 24px;
+  font-weight: bold;
+}
